@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+ultralytics
+opencv-python
+pyTelegramBotAPI
+python-dotenv
+pydantic
+pydantic-settings
+aiofiles
